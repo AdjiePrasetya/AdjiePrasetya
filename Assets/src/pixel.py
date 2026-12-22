@@ -58,6 +58,7 @@ class Px:
     def dot(self, x, y, c):
         if 0 <= x < self.w and 0 <= y < self.h:
             self.a[int(y), int(x)] = (*rgb(c), 255)
+        return self
 
     def line(self, x0, y0, x1, y1, c, t=1):
         n = int(max(abs(x1 - x0), abs(y1 - y0), 1))

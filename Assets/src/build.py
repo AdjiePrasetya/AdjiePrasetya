@@ -9,6 +9,7 @@ from pathlib import Path
 
 import banner
 import cards
+import minis
 
 OUT = Path(__file__).resolve().parents[1] / "profile"
 
@@ -24,6 +25,9 @@ cards.lock(OUT / "card-lock.svg")
 cards.rooms(OUT / "card-rooms.svg")
 cards.water(OUT / "card-water.svg")
 cards.kasir(OUT / "card-kasir.svg")
+cards.road(OUT / "card-road.svg")
+cards.site(OUT / "card-site.svg")
+minis.build(OUT)
 for key, label in (("linkedin", "LinkedIn"), ("instagram", "Instagram"), ("x", "X"), ("repos", "Repositories")):
     cards.button(OUT / f"btn-{key}.svg", key, label)
 cards.button(OUT / "btn-email.svg", "email", "Email", hot=True)

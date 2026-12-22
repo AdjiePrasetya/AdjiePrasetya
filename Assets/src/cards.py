@@ -243,6 +243,76 @@ def kasir(path):
     s.save(path, 3)
 
 
+# ---------------------------------------------------------------- road damage
+def road(path):
+    stops = ["#14171F", "#20252F", "#2E3541", "#404957"]
+    s = card("road", ["Road", "Damage"], "YOLO, in progress", stops, "Road damage: potholes roll by and a detector frames each one")
+    b = s.bg
+    b.rect(124, 0, 76, H, "#1F4A3A").rect(130, 0, 64, H, "#4A4F58").rect(130, 0, 2, H, "#C9C4B4").rect(192, 0, 2, H, "#C9C4B4")
+    s.add(b)
+    s.raw(f'<clipPath id="r"><rect x="124" y="0" width="76" height="{H}"/></clipPath><g clip-path="url(#r)"><g class="rd">')
+    L = 126                                                      # one loop of road, drawn twice
+    p = Px(76, L * 2)
+    for k in range(2):
+        r = np.random.default_rng(6)
+        for _ in range(120):
+            p.rect(r.integers(9, 66), k * L + r.integers(0, L), int(r.integers(1, 3)), 1, "#565C66" if r.random() < .5 else "#40454E")
+        for y in range(4, L, 21):
+            p.rect(37, k * L + y, 3, 11, AMBER)
+        for x, y in ((2, 20), (70, 60), (1, 96)):
+            p.rect(x, k * L + y, 3, 3, "#3E8C6C").rect(x + 1, k * L + y - 1, 1, 5, "#3E8C6C")
+    holes = ((19, 26, 9, 6), (55, 70, 8, 5), (22, 108, 6, 5))
+    for k in range(2):
+        for x, y, rx, ry in holes:
+            p.oval(x, k * L + y, rx, ry, "#2A2E35").oval(x, k * L + y, rx - 2, ry - 2, "#14171C").oval(x + 1, k * L + y + 1, max(1, rx - 5), max(1, ry - 4), "#33506A")
+    s.add(p, 124, -L)
+    T = 7
+    for i, (x, y, rx, ry) in enumerate(holes):
+        for k in range(2):
+            q, w, h = Px(2 * rx + 8, 2 * ry + 8), 2 * rx + 8, 2 * ry + 8
+            for cx, sx in ((0, 1), (w - 1, -1)):
+                for cy, sy in ((0, 1), (h - 1, -1)):
+                    for d in range(5):
+                        q.dot(cx + sx * d, cy, CORAL)
+                        q.dot(cx, cy + sy * d, CORAL)
+            s.add(q, 124 + x - rx - 4, -L + k * L + y - ry - 4, f"d{i}{k}")
+            # visible once the hole has come far enough into view
+            on = [t / 20 for t in range(T * 20) if 14 < -L + k * L + y + L * t / 20 / T < H + 8]
+            s.show(f"d{i}{k}", T, [(min(on), max(on) + .05)] if on else [])
+    s.raw("</g></g>")
+    s.anim("rd", T, [(0, "transform:translateY(0px)", f"steps({L})"), (T, f"transform:translateY({L}px)")])
+    s.save(path, 3)
+
+
+# ---------------------------------------------------------------- portfolio site
+def site(path):
+    stops = ["#0E1B2E", "#15294A", "#1E3A62", "#2A4F7E"]
+    s = card("site", ["Portfolio"], "Go, HTML, CSS", stops, "Portfolio: a web page builds itself and a cursor clicks the button")
+    b = s.bg
+    b.rect(118, 13, 84, 62, "#081120").rect(115, 10, 84, 62, "#E9E1CF").rect(115, 10, 84, 8, "#2B3C5E")
+    for i, c in enumerate((CORAL, AMBER, "#6FE3B4")):
+        b.rect(118 + i * 5, 13, 3, 3, c)
+    b.rect(136, 12, 58, 4, "#4A5F8C").rect(116, 18, 82, 53, "#F7F1E1")
+    s.add(b)
+    T = 8
+    av = Px(18, 18).rect(0, 0, 18, 18, "#8FB9BC").oval(8, 9, 4, 5, "#CF9468").rect(4, 3, 10, 3, "#17120F").rect(3, 14, 12, 4, "#26343C").rect(5, 8, 3, 2, INK).rect(10, 8, 3, 2, INK)
+    s.add(av, 120, 22, "e0")
+    parts = [(142, 24, 40, 4, INK), (142, 31, 50, 2, "#A79D8C"), (142, 35, 44, 2, "#A79D8C"), (120, 55, 22, 13, "#D97A55"), (146, 55, 22, 13, "#4A8FA8"), (172, 55, 22, 13, "#6E9A78")]
+    for i, (x, y, w, h, c) in enumerate(parts):
+        s.raw(f'<rect class="e{i + 1}" x="{x}" y="{y}" width="{w}" height="{h}" fill="{c}"/>')
+    s.raw(f'<g class="e7"><rect x="142" y="41" width="24" height="9" fill="{AMBER}"/><rect x="147" y="45" width="14" height="1" fill="{INK}"/></g>'
+          f'<g class="hit"><rect x="142" y="41" width="24" height="9" fill="{CORAL}"/><rect x="147" y="45" width="14" height="1" fill="{CREAM}"/></g>')
+    for i in range(8):
+        s.show(f"e{i}", T, [(.4 + i * .3, 7.5)])
+    s.css.append(".hit{opacity:0}")
+    s.show("hit", T, [(4.6, 4.9), (5.1, 5.4)])
+    cur = Px(8, 11).sprite(["#.......", "##......", "#o#.....", "#oo#....", "#ooo#...", "#oooo#..", "#ooooo#.", "#ooo####", "#o#o#...", "##.#o#..", "....#..."], {"#": INK, "o": "#FFFFFF"}, 0, 0)
+    s.add(cur, 157, 46, "cu")
+    s.anim("cu", T, [(0, "transform:translate(34px,22px)"), (3.2, "transform:translate(34px,22px)", "steps(20)"), (4.5, "transform:translate(0px,0px)"),
+                     (6.4, "transform:translate(0px,0px)", "steps(14)"), (7.4, "transform:translate(34px,22px)"), (T, "transform:translate(34px,22px)")])
+    s.save(path, 3)
+
+
 # ---------------------------------------------------------------- buttons and divider
 ICONS = {
     "linkedin": ["##.......", "##.......", ".........", "##.##.##.", "##.######", "##.##..##", "##.##..##", "##.##..##", "##.##..##"],
