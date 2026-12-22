@@ -63,18 +63,7 @@ Also in my toolkit: Hugging Face, MLflow, Airflow, Kafka, RabbitMQ, Redis, Sprin
 ### Contributions
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AdjiePrasetya/AdjiePrasetya/output/github-contribution-grid-snake-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/AdjiePrasetya/AdjiePrasetya/output/github-contribution-grid-snake.svg">
-    <img src="https://raw.githubusercontent.com/AdjiePrasetya/AdjiePrasetya/output/github-contribution-grid-snake-dark.svg" width="100%" alt="A snake eating my GitHub contributions">
-  </picture>
-</p>
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=AdjiePrasetya&amp;theme=github_dark">
-    <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=AdjiePrasetya&amp;theme=github">
-    <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=AdjiePrasetya&amp;theme=github_dark" alt="Contributions over the last year">
-  </picture>
+  <img src="https://raw.githubusercontent.com/AdjiePrasetya/AdjiePrasetya/output/contributions.svg" width="100%" alt="My GitHub contributions over the last year. A boat sails along the Kapuas at night and lights a floating lantern for every active day.">
 </p>
 
 <p align="center"><img src="./Assets/profile/divider.svg" width="100%" alt=""></p>
