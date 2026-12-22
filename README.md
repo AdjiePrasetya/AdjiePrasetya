@@ -1,141 +1,118 @@
-<img src="Assets/finally-banner.png" alt="GitHub Banner" width="100%" />
+<a href="https://github.com/AdjiePrasetya/doc-enhance-ocr">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AdjiePrasetya/AdjiePrasetya/main/Assets/profile/hero-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/AdjiePrasetya/AdjiePrasetya/main/Assets/profile/hero-light.svg">
+    <img src="https://raw.githubusercontent.com/AdjiePrasetya/AdjiePrasetya/main/Assets/profile/hero-dark.svg" width="100%" alt="Adjie Prasetya. The name starts out tilted, shadowed and noisy, then a seven stage pipeline cleans it and levels it at zero degrees.">
+  </picture>
+</a>
 
-<div align="center">
+Informatics student at Universitas Tanjungpura in Pontianak, Indonesia. I work on computer vision and applied machine learning, and I build the services and interfaces around them.
 
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/jiprsty4) 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/ajiii) 
-[![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/__kn0wn__) 
-[![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:adjie0915@gmail.com)
-![Visitors](https://visitor-badge.laobi.icu/badge?page_id=AdjiePrasetya.AdjiePrasetya)
+[LinkedIn](https://linkedin.com/in/ajiii) · [X](https://x.com/__kn0wn__) · [Instagram](https://instagram.com/jiprsty4) · [Email](mailto:adjie0915@gmail.com)
 
-</div>
+<sub>The banner is real output. I gave my name a shadow, blur, sensor noise and a 5.5° tilt, then ran it through the seven stages of <a href="https://github.com/AdjiePrasetya/doc-enhance-ocr">doc-enhance-ocr</a>. The last stage measured the tilt and removed it.</sub>
+
+## Selected work
+
+### [Document clean-up for OCR](https://github.com/AdjiePrasetya/doc-enhance-ocr)
+
+Phone photos of paper come out dim, noisy and crooked. This pipeline repairs them before Tesseract reads them. Across six test photos, the mean character error rate fell from 68.0% to 27.8%. The photo with glare got worse, and the chart shows that too.
+
+<a href="https://github.com/AdjiePrasetya/doc-enhance-ocr">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AdjiePrasetya/AdjiePrasetya/main/Assets/profile/ocr-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/AdjiePrasetya/AdjiePrasetya/main/Assets/profile/ocr-light.svg">
+    <img src="https://raw.githubusercontent.com/AdjiePrasetya/AdjiePrasetya/main/Assets/profile/ocr-dark.svg" width="100%" alt="Character error rate before and after clean-up for six photos. Five improve, the one with glare gets worse. The mean falls from 68.0% to 27.8%.">
+  </picture>
+</a>
+
+<sub>Python, OpenCV, scikit-image, Tesseract, Streamlit. Team course project.</sub>
+
+### [TanjakSyn](https://github.com/AdjiePrasetya/TanjakSyn)
+
+Virtual try-on for the tanjak, the folded cloth headdress worn by Malay men. MediaPipe finds the face, and three landmarks set the size, angle and position of the cloth. The catalogue explains where each style comes from and puts buyers in touch with the people who make them.
+
+<a href="https://github.com/AdjiePrasetya/TanjakSyn">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AdjiePrasetya/AdjiePrasetya/main/Assets/profile/tanjak-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/AdjiePrasetya/AdjiePrasetya/main/Assets/profile/tanjak-light.svg">
+    <img src="https://raw.githubusercontent.com/AdjiePrasetya/AdjiePrasetya/main/Assets/profile/tanjak-dark.svg" width="100%" alt="Three faces drawn as landmark points. A Bugis, a Pontianak and a Sambas tanjak settle on them and follow as the heads tilt.">
+  </picture>
+</a>
+
+<sub>Python, Flask, MediaPipe, OpenCV, SQLite. Cloth traced from the app's own images; the faces are schematic.</sub>
+
+### [Smart Door Lock](https://github.com/AdjiePrasetya/Smart-Door-Lock)
+
+Access control and live monitoring for campus server rooms and labs. MQTT may deliver the same fingerprint event twice, so the Go service keys every event by `event_id` and drops the copy. A database trigger refuses edits and deletes on the access log.
+
+<a href="https://github.com/AdjiePrasetya/Smart-Door-Lock">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AdjiePrasetya/AdjiePrasetya/main/Assets/profile/lock-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/AdjiePrasetya/AdjiePrasetya/main/Assets/profile/lock-light.svg">
+    <img src="https://raw.githubusercontent.com/AdjiePrasetya/AdjiePrasetya/main/Assets/profile/lock-dark.svg" width="100%" alt="An event travels from an ESP32 through Mosquitto to a Go service, then to the access log and a React dashboard. A repeated event is dropped.">
+  </picture>
+</a>
+
+<sub>Go, PostgreSQL, Mosquitto, WebSocket, TypeScript, React, Docker.</sub>
+
+### [SIPBMN-FT](https://github.com/AdjiePrasetya/SIPBMN-FT-UNTAN)
+
+Room and equipment loans for the Faculty of Engineering, covering 17 rooms. Every request is checked for overlaps inside a database transaction before it is saved.
+
+<a href="https://github.com/AdjiePrasetya/SIPBMN-FT-UNTAN">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AdjiePrasetya/AdjiePrasetya/main/Assets/profile/booking-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/AdjiePrasetya/AdjiePrasetya/main/Assets/profile/booking-light.svg">
+    <img src="https://raw.githubusercontent.com/AdjiePrasetya/AdjiePrasetya/main/Assets/profile/booking-dark.svg" width="100%" alt="A timetable for three rooms. A request that overlaps an existing booking is refused, and the same request at a free hour is accepted.">
+  </picture>
+</a>
+
+<sub>PHP 8, MySQL. Room names are real; the bookings shown are examples.</sub>
+
+### [Water Sort](https://adjieprasetya.github.io/)
+
+A browser puzzle that can solve itself. Breadth-first search finds the shortest answer, and depth-first search settles for the first one it reaches. The solution below came out of the solver. [Play it](https://adjieprasetya.github.io/) or [read the code](https://github.com/AdjiePrasetya/AdjiePrasetya.github.io).
+
+<a href="https://adjieprasetya.github.io/">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AdjiePrasetya/AdjiePrasetya/main/Assets/profile/water-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/AdjiePrasetya/AdjiePrasetya/main/Assets/profile/water-light.svg">
+    <img src="https://raw.githubusercontent.com/AdjiePrasetya/AdjiePrasetya/main/Assets/profile/water-dark.svg" width="100%" alt="Five tubes holding three liquids are sorted in seven pours, found by breadth-first search after 538 states.">
+  </picture>
+</a>
+
+<sub>JavaScript, HTML and CSS, no dependencies.</sub>
+
+## In progress
+
+**Road damage detection.** Pothole detection that feeds a Surface Distress Index estimate for PKRMS road surveys. The [repo](https://github.com/AdjiePrasetya/PKRMS---SDI-Method) holds the GPU-ready FastAPI container so far; the model comes next.
+
+**AI meeting assistant.** Speaker diarization and task extraction from recordings. Not public yet.
+
+## Machine learning notebooks
+
+| Notebook | Result |
+| :--- | :--- |
+| [Diabetes prediction](https://github.com/AdjiePrasetya/Diabetes-Model-Prediction-with-Ensemble-Models-and-Imbalance-Handling-Techniques), 100,000 records | Undersampling lifted random forest macro recall from 0.84 to 0.91 and cost it macro F1, 0.90 to 0.77 |
+| [Intrusion detection](https://github.com/AdjiePrasetya/Cybersecurity-Intrusion-Detection-Using-Ensemble-Methods), 9,537 sessions | Tuned random forest reached 0.89 accuracy and 0.88 macro F1 |
+| [Flight delays](https://github.com/AdjiePrasetya/Kaggle-Competition-mlcourse.ai-Flight-delays), Kaggle | Best submission scored 0.709 ROC AUC |
+| [Innovative AI Challenge 2024](https://github.com/AdjiePrasetya/Competitive-Machine-Learning-on-Kaggle-with-Regression-model-by-Innovative-AI-Challenge-2024), Kaggle | 62nd place, my first competition |
+
+[All repositories](https://github.com/AdjiePrasetya?tab=repositories)
+
+## Tools
+
+| | Used in the repos on this page |
+| :--- | :--- |
+| Vision | OpenCV, scikit-image, MediaPipe, Tesseract |
+| Machine learning | scikit-learn, XGBoost, LightGBM, imbalanced-learn, pandas, NumPy |
+| Backend | Go, Python (Flask, FastAPI), PHP, PostgreSQL, MySQL, SQLite, MQTT, WebSocket |
+| Frontend | TypeScript, React, JavaScript, Streamlit |
+| Delivery | Docker, Nginx, systemd |
+
+Also in my toolkit, not yet behind a public project: PyTorch, TensorFlow, Hugging Face, MLflow, Airflow, Kafka, RabbitMQ, Redis, Spring, C++ and Rust. For security work: Kali, Wireshark, Burp Suite, Nmap, sqlmap and Metasploit.
 
 ---
 
-## `About Me`
-
-```text
-name        : Adjie Prasetya
-role        : AI Engineer · ML Ops
-university  : Tanjungpura University
-major       : Informatics (2nd Year)
-location    : Pontianak, West Kalimantan, Indonesia 🇮🇩
-
-currently   :
-  building  : Pothole Detection for SDI Prediction in PKRMS, AI Meeting Assistant with Diarization & Task Extraction
-  exploring : Deep Learning, Pytorch, Pretrained Models, Fine Tuning, Local LLMs, Object Detection
-  open_to   : Collaborations, open-source contributions, freelance works
-```
-
-> *"Passionate about building end-to-end AI solutions —
-> from experimenting with deep learning and object detection in PyTorch
-> to deploying scalable machine learning workflows."*
-
----
-
-
-## ⚙️ Tech Stack
-
-<details open>
-<summary><b>🤖 AI · ML · Data Engineering</b></summary>
-<br>
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
-![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
-![MLflow](https://img.shields.io/badge/MLflow-0194E2?style=for-the-badge&logo=mlflow&logoColor=white)
-![Apache Airflow](https://img.shields.io/badge/Apache_Airflow-017CEE?style=for-the-badge&logo=apache-airflow&logoColor=white)
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
-
-</details>
-
-<details open>
-<summary><b>🔧 Backend · APIs · Message Brokers</b></summary>
-<br>
-
-![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)
-![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
-![Rust](https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white)
-![Java](https://img.shields.io/badge/Java_Spring-6DB33F?style=for-the-badge&logo=spring&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Kafka](https://img.shields.io/badge/Apache_Kafka-231F20?style=for-the-badge&logo=apache-kafka&logoColor=white)
-![RabbitMQ](https://img.shields.io/badge/RabbitMQ-FF6600?style=for-the-badge&logo=rabbitmq&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-
-</details>
-
-
-<details open>
-<summary><b>🛡️ Cybersecurity · SecOps · Offensive Security</b></summary>
-<br>
-
-![Kali](https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kali-linux&logoColor=white)
-![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white)
-![Burp Suite](https://img.shields.io/badge/Burp_Suite-FF6633?style=for-the-badge&logo=portswigger&logoColor=white)
-![OWASP](https://img.shields.io/badge/OWASP-000000?style=for-the-badge&logo=owasp&logoColor=white)
-![Nmap](https://img.shields.io/badge/Nmap-4B0082?style=for-the-badge&logoColor=white)
-![SQLMap](https://img.shields.io/badge/SQLMap-CC0000?style=for-the-badge&logoColor=white)
-![XSStrike](https://img.shields.io/badge/XSStrike-FF8C00?style=for-the-badge&logoColor=white)
-![Metasploit](https://img.shields.io/badge/Metasploit-2596CD?style=for-the-badge&logoColor=white)
-
-![Vulnerability Assessment](https://img.shields.io/badge/Vulnerability_Assessment-1A1B27?style=for-the-badge)
-![Penetration Testing](https://img.shields.io/badge/Penetration_Testing-1A1B27?style=for-the-badge)
-![SQL Injection](https://img.shields.io/badge/SQL_Injection-1A1B27?style=for-the-badge)
-![XSS](https://img.shields.io/badge/XSS-1A1B27?style=for-the-badge)
-![SIEM](https://img.shields.io/badge/SIEM-1A1B27?style=for-the-badge)
-![Cryptography/PKI](https://img.shields.io/badge/Cryptography%2FPKI-1A1B27?style=for-the-badge)
-![OSINT](https://img.shields.io/badge/OSINT-1A1B27?style=for-the-badge)
-![Network Scanning](https://img.shields.io/badge/Network_Scanning-1A1B27?style=for-the-badge)
-![Web App Security](https://img.shields.io/badge/Web_App_Security-1A1B27?style=for-the-badge)
-
-</details>
-
----
-
-## 📊 GitHub Stats
-<div align="center">
-  
-![](http://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=AdjiePrasetya&theme=zenburn)
-![](http://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=AdjiePrasetya&theme=zenburn)
-![](http://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=AdjiePrasetya&theme=zenburn)
-![](http://github-profile-summary-cards.vercel.app/api/cards/stats?username=AdjiePrasetya&theme=zenburn)
-![](http://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=AdjiePrasetya&theme=zenburn&utcOffset=8)
-
-</div>
-
-## 🐍 Contribution Snake
-<div align="center">
-<picture>
-  <source media="(prefers-color-scheme: dark)"
-    srcset="https://raw.githubusercontent.com/AdjiePrasetya/AdjiePrasetya/output/github-contribution-grid-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)"
-    srcset="https://raw.githubusercontent.com/AdjiePrasetya/AdjiePrasetya/output/github-contribution-grid-snake.svg" />
-  <img alt="Contribution Snake" src="https://raw.githubusercontent.com/AdjiePrasetya/AdjiePrasetya/output/github-contribution-grid-snake-dark.svg" />
-</picture>
-</div>
-
-## 🏆 Trophies
-
-<div align="center">
-
-<!-- [![trophy](https://github-profile-trophy.vercel.app/?username=Lapnes&theme=darkhub&no-frame=true&no-bg=true&margin-w=8&column=7&rank=-C,-UNKNOWN)](https://github.com/ryo-ma/github-profile-trophy) -->
-
-<!-- or -->
-
-[![trophy](https://github-trophies.vercel.app/?username=AdjiePrasetya&theme=dark_dimmed&no-frame=true&no-bg=true&margin-w=8&column=7)](https://github.com/lucthienphong1120/github-trophies)
-
-</div>
-
-
-<div align="center">
-
-*`> Coding the world we want to live in.`*
-  
-![Footer](https://capsule-render.vercel.app/api?type=waving&color=0:050a0f,50:2d2d2d,100:050a0f&height=80&section=footer)
-
-
-</div>
-
+Open to collaboration, open-source work and freelance projects. Write to [adjie0915@gmail.com](mailto:adjie0915@gmail.com).
