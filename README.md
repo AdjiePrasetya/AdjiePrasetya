@@ -52,9 +52,9 @@ Most of my other repos are machine learning notebooks. Good ones to start with: 
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py,opencv,sklearn,pytorch,tensorflow,go,flask,fastapi,php,java,postgres,mysql,sqlite,ts,react,js,html,css,docker,nginx,linux,kali&amp;theme=dark&amp;perline=11">
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=py,opencv,sklearn,pytorch,tensorflow,go,flask,fastapi,php,java,postgres,mysql,sqlite,ts,react,js,html,css,docker,nginx,linux,kali&amp;theme=light&amp;perline=11">
-    <img src="https://skillicons.dev/icons?i=py,opencv,sklearn,pytorch,tensorflow,go,flask,fastapi,php,java,postgres,mysql,sqlite,ts,react,js,html,css,docker,nginx,linux,kali&amp;theme=dark&amp;perline=11" alt="Python, OpenCV, scikit-learn, PyTorch, TensorFlow, Go, Flask, FastAPI, PHP, Java, PostgreSQL, MySQL, SQLite, TypeScript, React, JavaScript, HTML, CSS, Docker, Nginx, Linux, Kali Linux">
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py%2Copencv%2Csklearn%2Cpytorch%2Ctensorflow%2Cgo%2Cflask%2Cfastapi%2Cphp%2Cjava%2Cpostgres%2Cmysql%2Csqlite%2Cts%2Creact%2Cjs%2Chtml%2Ccss%2Cdocker%2Cnginx%2Clinux%2Ckali&amp;theme=dark&amp;perline=11">
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=py%2Copencv%2Csklearn%2Cpytorch%2Ctensorflow%2Cgo%2Cflask%2Cfastapi%2Cphp%2Cjava%2Cpostgres%2Cmysql%2Csqlite%2Cts%2Creact%2Cjs%2Chtml%2Ccss%2Cdocker%2Cnginx%2Clinux%2Ckali&amp;theme=light&amp;perline=11">
+    <img src="https://skillicons.dev/icons?i=py%2Copencv%2Csklearn%2Cpytorch%2Ctensorflow%2Cgo%2Cflask%2Cfastapi%2Cphp%2Cjava%2Cpostgres%2Cmysql%2Csqlite%2Cts%2Creact%2Cjs%2Chtml%2Ccss%2Cdocker%2Cnginx%2Clinux%2Ckali&amp;theme=dark&amp;perline=11" alt="Python, OpenCV, scikit-learn, PyTorch, TensorFlow, Go, Flask, FastAPI, PHP, Java, PostgreSQL, MySQL, SQLite, TypeScript, React, JavaScript, HTML, CSS, Docker, Nginx, Linux, Kali Linux">
   </picture>
 </p>
 
